@@ -1,7 +1,11 @@
 Welcome to the my wiki!
 
 
-How to Create a local ISO repository using the command line (CLI)
+# How to Create a local ISO repository
+
+# CLI
+
+Using the command line
 
 Create the directory:
 
@@ -15,8 +19,29 @@ The new storage repository was created. To list your XenServer storage repositor
 
 `xe sr-list`
 
-Using the web UI you should be able to create an SMB / CIFS ISO Storage Repo in XOA by going to;
+
+# CIFS
+
+Using a CIFS share
+
+Run the following command to create the Storage Repository by using the following command:
+
+`xe-mount-iso-sr //server/share -o username=arg,password=arg,domain=arg,sec=ntlmv2`
+
+If using XenServer 7 or above append cache=none to the command:
+
+`xe-mount-iso-sr //server/share -o username=arg,password=arg,domain=arg,sec=ntlmv2,cache=none`
+
+# Web UI
+
+Using the web UI
+
+Create an SMB / CIFS ISO Storage Repo in XOA by going to;
+
 `New --> Storage --> Then select SMB from the "Select storage type" dropdown list`.
+
 Then fill in all the other required details and you should be good to go.
+
+
 
 For more info go to `https://xcp-ng.org/forum/`
