@@ -59,4 +59,4 @@ Then fill in all the other required details and you should be good to go.
 
 
 
-For more info go to `https://xcp-ng.org/forum/`
+For more info go to [xcp-ng.org forums page](https://xcp-ng.org/forum/)
