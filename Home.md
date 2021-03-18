@@ -5,11 +5,11 @@ How to Create a local ISO repository using the command line (CLI)
 
 Create the directory:
 
-`mkdir -p /opt/xensource/packages/iso`
+`mkdir -p /var/opt/xen/ISO`
 
 Now, its time to create/register our new storage repository with XenServer:
 
-`xe sr-create name-label ="ISO Repository" type=iso device-config:location=/opt/xensource/packages/iso device-config:legacy_mode=true content-type=iso`
+`xe sr-create name-label ="ISO Repository" type=iso device-config:location=/var/opt/xen/ISO device-config:legacy_mode=true content-type=iso`
 
 The new storage repository was created. To list your XenServer storage repository run:
 
