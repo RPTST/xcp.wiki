@@ -1,4 +1,4 @@
-Welcome to the xcp wiki!
+Welcome to the my wiki!
 
 
 How to Create a local ISO repository
