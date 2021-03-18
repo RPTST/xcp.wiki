@@ -53,14 +53,18 @@ Using NFS file share
 
 Run the following command to create the Storage Repository by using the following command:
 
-`xe sr-create name=iso type=iso content-type=iso device-config:location=10.0.0.33:/iso name-label=iso device-config:nfsversion=49256c30a-94ed-676c-26ec-7c822d10512f`
+`showmount -e 192.168.0.15`
+
+`mount -t nfs 192.168.0.15:/iso /mnt/`
+
+`xe sr-create name=iso type=iso content-type=iso device-config:location=192.168.0.15:/iso name-label=iso device-config:nfsversion=4`
 
 
 # Web UI
 
 Using the web UI
 
-Create an SMB / CIFS ISO Storage Repo in XOA by going to;
+Create an SMB / CIFS / NFS ISO Storage Repo in XOA by going to;
 
 `New --> Storage --> Then select SMB from the "Select storage type" dropdown list`.
 
