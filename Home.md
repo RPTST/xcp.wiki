@@ -1,7 +1,7 @@
 Welcome to the my wiki!
 
 
-How to Create a local ISO repository
+How to Create a local ISO repository using the command line (CLI)
 
 `xe sr-create name-label ="ISO Repository" type=iso device-config:location=/opt/xensource/packages/iso device-config:legacy_mode=true content-type=iso`
 
