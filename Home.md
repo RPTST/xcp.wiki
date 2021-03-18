@@ -34,15 +34,17 @@ If using XenServer 7 or above append cache=none to the command:
 
 * Note: Depending on the Security Mode used, you might need to use different “sec” options, which includes:
 
-    none - attempt to connection as a null user (no name)
-    krb5 - Use Kerberos version 5 authentication
-    krb5i -  Use Kerberos authentication and packet signing
-    ntlm - Use NTLM password hashing
-    ntlmi Use NTLM password hashing with signing
-    ntlmv2 Use NTLMv2 password hashing
-    ntlmv2i Use NTLMv2 password hashing with packet signing
-    ntlmssp - Use NTLMv2 password hashing encapsulated in Raw NTLMSSP message
-    ntlmsspi - Use NTLMv2 password hashing encapsulated in Raw NTLMSSP message, and force packet signing
+> * none - attempt to connection as a null user (no name)
+> * krb5 - Use Kerberos version 5 authentication
+> * krb5i -  Use Kerberos authentication and packet signing
+> * ntlm - Use NTLM password hashing
+> * ntlmi Use NTLM password hashing with signing
+> * ntlmv2 Use NTLMv2 password hashing
+> * ntlmv2i Use NTLMv2 password hashing with packet signing
+> * ntlmssp - Use NTLMv2 password hashing encapsulated in Raw NTLMSSP message
+> * ntlmsspi - Use NTLMv2 password hashing encapsulated in Raw NTLMSSP message, and force packet signing
+
+***
 
 
 # Web UI
