@@ -166,7 +166,7 @@ Record the UUID:
 This will define the install location for the net installer of the OS.
 
 
-# Increasing the size of the Cirtual Disk image
+# Increasing the size of the Virtual Disk image
 
 Lastly, update the size of your virtual disk. The below command will increase the size to 15GB:
 
